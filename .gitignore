@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# 环境变量（敏感信息，禁止提交）
+.env
+
+# 脚本运行输出
+output/
+downloads/
+results/
+*.xlsx
+
+# 脚本运行截图（仅忽略运行生成的截图，docs 下的展示截图保留）
+automation/screenshots/
+screenshots/
+
+# 但保留作品展示页用的已打码截图
+!docs/screenshots/
+!docs/screenshots/*.png
+
+# 临时文件
+*.log
+.DS_Store
+Thumbs.db
